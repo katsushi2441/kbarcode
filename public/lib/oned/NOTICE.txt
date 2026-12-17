@@ -1,0 +1,32 @@
+Kurage Barcode (kbarcode) - 1D barcode reader for PHP
+
+This directory contains a PHP port of parts of ZXing ("Zebra Crossing"),
+https://github.com/zxing/zxing , licensed under the Apache License, Version 2.0
+(see LICENSE in this directory).
+
+  Copyright 2007-2009 ZXing authors
+
+Ported from core/src/main/java/com/google/zxing/ (upstream commit d3aa750c,
+2026-12-17):
+
+  oned/OneDReader.java              -> OneDReader.php (helpers; the row loop is in ../kb_oned.php)
+  oned/UPCEANReader.java            -> UPCEANReader.php
+  oned/EAN13Reader.java             -> EAN13Reader.php
+  oned/EAN8Reader.java              -> EAN8Reader.php
+  oned/UPCAReader.java              -> UPCAReader.php
+  oned/MultiFormatUPCEANReader.java -> MultiFormatUPCEANReader.php
+  oned/Code128Reader.java           -> Code128Reader.php
+  oned/Code39Reader.java            -> Code39Reader.php
+  oned/ITFReader.java               -> ITFReader.php
+  oned/MultiFormatOneDReader.java   -> MultiFormatOneDReader.php
+  common/BitArray.java              -> BitArray.php
+  common/GlobalHistogramBinarizer.java (row path only) -> GlobalHistogramRowBinarizer.php
+  Result / ReaderException family   -> Result.php, Exceptions.php
+
+Each ported file keeps the original copyright notice and states that it was
+modified (ported to PHP). Not ported: UPC-E, Code 93, Codabar, RSS, the
+UPC/EAN 2/5-digit add-ons, the EAN country lookup and the result point callback.
+
+The photo pre-processing in ../kb_oned.php (resizing, line averaging, contrast,
+local thresholding, unsharp mask, centre zoom, two-line confirmation) is
+original to kbarcode and is not part of ZXing.

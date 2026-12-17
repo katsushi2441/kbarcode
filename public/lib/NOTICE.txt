@@ -1,0 +1,27 @@
+同梱しているライブラリ
+
+qrcode.min.js
+  QR Code Generator for JavaScript 1.4.4
+  Copyright (c) 2009 Kazuhiko Arase
+  https://github.com/kazuhikoarase/qrcode-generator
+  MIT License (http://www.opensource.org/licenses/mit-license.php)
+  The word "QR Code" is registered trademark of DENSO WAVE INCORPORATED
+
+zxing/
+  khanamiryan/php-qrcode-detector-decoder（ZXing の PHP への移植）
+  https://github.com/khanamiryan/php-qrcode-detector-decoder
+  MIT License / Apache License 2.0（zxing/LICENSE-MIT・zxing/LICENSE-ASL-2.0）
+
+JsBarcode.all.min.js
+  JsBarcode 3.12.3
+  Copyright (c) 2016 Johan Lindell
+  https://github.com/lindell/JsBarcode
+  MIT License（JsBarcode-LICENSE.txt）
+
+oned/
+  ZXing（https://github.com/zxing/zxing）の1次元バーコードの読み取り（oned）の一部を PHP に移したもの
+  Copyright 2007-2009 ZXing authors
+  Apache License 2.0（oned/LICENSE・oned/NOTICE.txt）。移したファイルには元の著作権表示と、変更した旨を残している
+
+kb_oned.php
+  写真から1次元バーコードを読む入口（縮小・線の平均・明暗の調整・2本の線での確かめなど）。株式会社エクスブリッジ作・MIT License

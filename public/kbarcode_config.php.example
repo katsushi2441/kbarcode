@@ -1,0 +1,9 @@
+<?php
+/** Kurage バーコード照合の設定。このファイルを kbarcode_config.php という名前で kbarcode.php と同じ場所に置く。 */
+define('KB_ORG_NAME', 'サンプル株式会社');          // 画面の上に出す会社の名前
+define('KB_ADMIN_PASS', '');                        // 管理画面の合言葉（必ず長いものにする）
+define('KB_PIN', '');                               // 照合する人の暗証（空なら暗証なし）
+// define('KB_YES_LABEL', '本物');                  // 登録済みのときの表示（既定は YES）
+// define('KB_NO_LABEL', '登録なし');               // 未登録のときの表示（既定は NO）
+// define('KB_KEEP_FAILS_DAYS', 14);                // 読めなかった写真を残す日数（0 で残さない）
+// define('KB_API_TOKEN', '');                      // AI（MCP）の窓口の合言葉。php -r "echo bin2hex(random_bytes(32));" で作る

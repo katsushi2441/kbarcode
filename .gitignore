@@ -1,0 +1,5 @@
+outputs/*
+!outputs/kbarcode-ogp.png
+public/kbarcode_config.php
+public/kbarcode_data/
+tests/shots/
