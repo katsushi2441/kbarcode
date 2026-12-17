@@ -4,7 +4,7 @@
 入荷・出荷の検品や棚卸しの照合に使う。
 
 - デモ: https://proto.exbridge.jp/kbarcode/
-- 導入版（説明書つき・導入の相談）: https://kappstore.exbridge.jp/
+- 導入版（説明書つき・導入の相談）: https://kappstore.exbridge.jp/app.php?id=f2b31a618a2b66d9
 - 置き方: [docs/01_setup.md](docs/01_setup.md)
 - AI（Claude など）から読む: [docs/02_ai_mcp.md](docs/02_ai_mcp.md)
 - MIT License / 株式会社エクスブリッジ

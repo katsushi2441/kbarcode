@@ -1,7 +1,7 @@
 <?php
 // デモのトップ：Kurage バーコード照合 の説明。照合の画面は kbarcode.php
 $url = 'https://proto.exbridge.jp/kbarcode/';
-$store = 'https://kappstore.exbridge.jp/app.php?id=__KAPPSTORE_ID__';
+$store = 'https://kappstore.exbridge.jp/app.php?id=f2b31a618a2b66d9';
 $title = 'バーコード照合システム｜スマホで撮って登録番号とYES/NO（Kurage バーコード照合）';
 $desc = 'スマホのブラウザでバーコードを撮ると、サーバーが写真から読み取り、登録した番号と照合して YES / NO を出すシステムのデモです。JAN・CODE128・CODE39・ITF の1次元バーコードとQRコードを、アプリなしで読みます。入荷・出荷の検品や棚卸しに。';
 $share = '【Kurage バーコード照合】スマホのブラウザでバーコードを撮ると、登録した番号と照合して YES / NO を出すシステムのデモ。JAN・CODE128・ITF・QRコードを、アプリなしで読めます。';
